@@ -1,53 +1,53 @@
 {
-  "updated_at": "03-Dec-2026 07:14 PM IST",
+  "updated_at": "17-Dec-2026 10:50 PM IST",
   "indices": [
     {
       "label": "NIFTY 50",
       "ticker": "^NSEI",
-      "close": 25648.5,
-      "prev_close": 25670.0,
-      "open": 25779.85,
-      "high": 25820.0,
-      "low": 25480.75,
-      "change": -21.5,
-      "change_pct": -0.08,
-      "date": "03-Dec-2026"
+      "close": 25660.25,
+      "prev_close": 25666.7,
+      "open": 25596.2,
+      "high": 25679.65,
+      "low": 25455.9,
+      "change": -6.45,
+      "change_pct": -0.03,
+      "date": "17-Dec-2026"
     },
     {
       "label": "BANKNIFTY",
       "ticker": "^NSEBANK",
-      "close": 63275.7,
-      "prev_close": 63785.55,
-      "open": 64027.6,
-      "high": 64086.95,
-      "low": 62923.95,
-      "change": -509.85,
-      "change_pct": -0.8,
-      "date": "03-Dec-2026"
+      "close": 63579.75,
+      "prev_close": 63250.95,
+      "open": 63194.75,
+      "high": 63702.7,
+      "low": 62860.15,
+      "change": 328.8,
+      "change_pct": 0.52,
+      "date": "17-Dec-2026"
     },
     {
       "label": "SENSEX",
       "ticker": "^BSESN",
-      "close": 83367.37,
-      "prev_close": 83630.69,
-      "open": 84133.8,
-      "high": 84176.95,
-      "low": 83001.21,
-      "change": -263.32,
-      "change_pct": -0.31,
-      "date": "03-Dec-2026"
+      "close": 83527.41,
+      "prev_close": 83537.32,
+      "open": 83407.57,
+      "high": 83669.79,
+      "low": 82946.72,
+      "change": -9.91,
+      "change_pct": -0.01,
+      "date": "17-Dec-2026"
     },
     {
       "label": "NIFTY IT",
       "ticker": "^CNXIT",
-      "close": 32296.95,
-      "prev_close": 32547.25,
-      "open": 32773.25,
-      "high": 32933.2,
-      "low": 32179.75,
-      "change": -250.3,
-      "change_pct": -0.77,
-      "date": "03-Dec-2026"
+      "close": 32258.3,
+      "prev_close": 32949.8,
+      "open": 32441.05,
+      "high": 32863.75,
+      "low": 32244.65,
+      "change": -691.5,
+      "change_pct": -2.1,
+      "date": "17-Dec-2026"
     }
   ]
 }
